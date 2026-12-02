@@ -4,7 +4,7 @@ Dep. Variable:        Reasoning_Total   R-squared:                       0.014
 Model:                            OLS   Adj. R-squared:                 -0.009
 Method:                 Least Squares   F-statistic:                    0.6051
 Date:                Tue, 01 Dec 2026   Prob (F-statistic):              0.659
-Time:                        12:43:14   Log-Likelihood:                 60.041
+Time:                        19:13:08   Log-Likelihood:                 60.041
 No. Observations:                 180   AIC:                            -110.1
 Df Residuals:                     175   BIC:                            -94.12
 Df Model:                           4                                         
